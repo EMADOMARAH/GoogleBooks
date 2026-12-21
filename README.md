@@ -2,6 +2,14 @@
 
 Browse books about cars and food in two Android tabs.
 
+## Screen previews
+
+Static previews rendered from the Android XML layouts. Runtime content and custom controls may differ.
+
+| [Splash](app/src/main/res/layout/activity_splash_screen.xml) |
+| :---: |
+| <img src="docs/screens/activity_splash_screen.png" width="235" alt="Splash"> |
+
 ## How it works
 
 Each fragment supplies a topic query to Google Books. The network utility reads JSON over HttpURLConnection. RecyclerView rows show the title and author, with Picasso loading available thumbnails.
